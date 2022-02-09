@@ -174,9 +174,6 @@ working on a issue or when your project lead tell you to.
 13. > `git
 checkout main` 
 
-14. `> git
-pull`
-15. > `git
-checkout <your branch name>`
-16. > git
-`pull origin main –-rebase`
+14. `> git pull`
+15. `> git checkout <your branch name>`
+16. `> git pull origin main –-rebase`
