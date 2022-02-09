@@ -16,3 +16,18 @@ For this first meeting of the sprint there is about 30 minutes for discussion fo
 During the Sprint each issue will go through the same process shown in the diagram below
 
 ![Issue Cycle](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/issuecycle.png)
+Yellow and light blue are the leads while red and dark blue are done by
+members.
+
+The red step (Designing, developing and testing) is to be done by
+the member(s) assigned to the issue. Multiple people can collaborate
+in this step and it is encouraged that if members are stuck they
+should go ask the project lead, subsystem or other knowledgeable
+member on discord. Once the issue has been tested it can be submitted
+by the assigned member by making a pull request. Then issue can be
+moved to developed in the github project board, Another member on the
+project will then review the issue and suggest, this review step is
+not necessary for small projects (less than 2 members). After all
+review suggestions are addressed the reviewer can move the issue into
+reviewed. Finally the leads can review the issue and merge the
+changes into main.
