@@ -56,7 +56,7 @@ one key difference. The dash is missing between the subsystem and
 Project Name.
 
 _Rocket Issue:_
-
+![Rocket issue naming ](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/SoftwareissuediagramRocketspecific.png)
 _Non-rocket Issue:_
 
 
