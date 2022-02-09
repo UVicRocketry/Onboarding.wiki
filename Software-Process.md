@@ -112,7 +112,7 @@ cmd (see figure below)
 You can now clone the repository, to do this you’ll need the url
 which you can find on the repositories page by clicking on the green
 button that says code.
-
+![Click to copy url ](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/cloneRepo.png)
 now in the terminal window you can run the command 
 
 
