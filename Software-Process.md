@@ -129,3 +129,54 @@ Now you can create
 your branch, but before you do notice the name of the branch your
 currently on, this is the master branch a you will need use this name
 in order to push your changes later.
+
+### Quick list of commands needed to contribute
+Create
+Branch
+1. `> git checkout main` 
+
+2. `> git pull`
+3. `> git checkout -b <branchname>`
+
+
+
+
+**Committing **
+
+5. `> git status` (tells you what
+files have been edited)
+6. `> git add <filename>` (do
+all files with a .)
+7. `> git commit -m` ‘write your commit
+message’
+8. `> :qw` to get out of vim mode
+
+
+
+
+**Creating a pull request **
+
+9.  `> git push  -u origin <branch
+name> (publish branch)`
+
+10. Go to github login to your profile
+11. Go to the repository your commiting to 
+
+12. Click the green “compare and pull request”
+
+
+
+
+**Updating your branch **
+
+Do this every time before you start
+working on a issue or when your project lead tell you to.
+13. > `git
+checkout main` 
+
+14. `> git
+pull`
+15. > `git
+checkout <your branch name>`
+16. > git
+`pull origin main –-rebase`
