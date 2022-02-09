@@ -95,3 +95,17 @@ screenshot below
 	(everyone should rebase after this step to get the change on their branch if an important feature)
 
 ## Contribution
+
+You can either read through this or watch this video: [https://www.youtube.com/watch?v=2ITdHWdOt40](Github Tutorial)
+
+Before starting to
+contribute make sure you have a location to store all your repository
+on your local machine in a place you will remember. Once you have
+created this folder you can start contributing. 
+
+Start by going to
+your terminal and navigating to that folder you use to store all your
+UVR repositories. To do this  use the `cd` command or if you’re on
+windows you can navigate to the folder in your file explorer and type
+cmd (see figure below)
+
