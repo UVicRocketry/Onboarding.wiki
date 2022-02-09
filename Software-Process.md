@@ -93,3 +93,5 @@ screenshot below
 * Reviewed → Done
 	If lead has merged the change into the main branch
 	(everyone should rebase after this step to get the change on their branch if an important feature)
+
+## Contribution
