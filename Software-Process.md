@@ -74,3 +74,27 @@ Branch name: **X1-AV-1**
 
 ### **Pull Requests**
 Pull requests are named exactly the same and the issue it originated from
+
+## The Board
+Sprint Boards are to be maintained by project leads and subsystem leads. 
+
+The boards are broken down into 5 column which are shown in the
+screenshot below
+
+### Moving Issues 
+Todo → In Progress:
+	If assigned member has created a
+branch for the issue 
+
+In Progress → Developed
+	Assigned member has created a pull
+request
+Developed → Reviewed
+	If assigned member has addressed all
+of reviewer’s suggestions then the reviewer can move 	issue to
+‘Reviewed’
+Reviewed → Done
+	If lead has merged the change into
+the main branch
+	(everyone should rebase after this
+step to get the change on their branch if an important 	feature)
