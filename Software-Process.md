@@ -131,12 +131,15 @@ currently on, this is the master branch a you will need use this name
 in order to push your changes later.
 
 ### Quick list of commands needed to contribute
+
 **Create Branch**
+
 1. `> git checkout main` 
 2. `> git pull`
 3. `> git checkout -b <branchname>`
 
 **Committing**
+
 5. `> git status` (tells you whatfiles have been edited)
 6. `> git add <filename>` (doall files with a .)
 7. `> git commit -m` ‘write your commitmessage’
@@ -144,12 +147,14 @@ in order to push your changes later.
 
 
 **Creating a pull request**
+
 9.  `> git push  -u origin <branchname> (publish branch)`
 10. Go to github login to your profile
 11. Go to the repository your commiting to 
 12. Click the green “compare and pull request”
 
 **Updating your branch**
+
 13. `> git checkout main`
 14. `> git pull`
 15. `> git checkout <your branch name>`
