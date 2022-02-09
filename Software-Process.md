@@ -108,4 +108,4 @@ your terminal and navigating to that folder you use to store all your
 UVR repositories. To do this  use the `cd` command or if you’re on
 windows you can navigate to the folder in your file explorer and type
 cmd (see figure below)
-
+![Cmd through file explorer ](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/contributingcmd.png)
