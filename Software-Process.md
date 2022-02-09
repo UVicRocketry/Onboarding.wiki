@@ -58,5 +58,13 @@ Project Name.
 _Rocket Issue:_
 ![Rocket issue naming ](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/SoftwareissuediagramRocketspecific.png)
 _Non-rocket Issue:_
+![Non-rocket naming](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/Softwareissuediagramnon-rocket.png)
 
+**Branches**
+Branches are to be named almost exactly the same as issues expect they exclude the description at the end.
 
+Example: 
+
+Issue name: X1-AV-1 Main loop error checking  
+→ 
+Branch name: X1-AV-1
