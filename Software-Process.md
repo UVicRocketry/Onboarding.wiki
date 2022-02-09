@@ -65,6 +65,9 @@ Branches are to be named almost exactly the same as issues expect they exclude t
 
 Example: 
 
-Issue name: X1-AV-1 Main loop error checking  
+
+Issue name: X1-AV-1 Main loop error checking 
+ 
 → 
+
 Branch name: X1-AV-1
