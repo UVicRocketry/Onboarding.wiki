@@ -109,3 +109,23 @@ UVR repositories. To do this  use the `cd` command or if you’re on
 windows you can navigate to the folder in your file explorer and type
 cmd (see figure below)
 ![Cmd through file explorer ](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/contributingcmd.png)
+You can now clone the repository, to do this you’ll need the url
+which you can find on the repositories page by clicking on the green
+button that says code.
+
+now in the terminal window you can run the command 
+
+
+
+
+`>git clone <repository url>`
+
+
+
+This will generate a
+local copy of the repository on your computer.  
+
+Now you can create
+your branch, but before you do notice the name of the branch your
+currently on, this is the master branch a you will need use this name
+in order to push your changes later.
