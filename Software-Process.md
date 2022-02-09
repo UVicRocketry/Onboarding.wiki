@@ -14,4 +14,4 @@ ends the software portion of the meeting is over.
 For this first meeting of the sprint there is about 30 minutes for discussion for new issue creation. When ever a member takes on a a new task or issue they will set a concrete goal to be accomplished by the end of the sprint. If they think they can't complete the task with the 4 week window the issue should be broken down more. For the last there is a retrospective. The retrospective includes taking about issues that need to spilled over into the next sprint and member debriefs on the sprint. 
 
 During the Sprint each issue will go through the same process shown in the diagram below
-[[https://github.com/UVicRocketry/Onboarding/pictures/softwareProcess/issuecycle.png|alt=issue cycle]]
+
