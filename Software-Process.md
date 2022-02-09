@@ -154,13 +154,9 @@ in order to push your changes later.
 11. Go to the repository your commiting to 
 12. Click the green “compare and pull request”
 
-**Updating your branch **
-
-Do this every time before you start
-working on a issue or when your project lead tell you to.
-13. > `git
-checkout main` 
-
+******Updating your branch******
+13. > `git checkout main` 
 14. `> git pull`
 15. `> git checkout <your branch name>`
 16. `> git pull origin main –-rebase`
+Do this every time before you start working on a issue or when your project lead tell you to.
