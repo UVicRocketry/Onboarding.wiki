@@ -31,3 +31,32 @@ not necessary for small projects (less than 2 members). After all
 review suggestions are addressed the reviewer can move the issue into
 reviewed. Finally the leads can review the issue and merge the
 changes into main.
+
+# General Workflow
+
+Forsoftware related tasks everything starts in OpenProject and will end
+in Github with a Pull Request. In this section I will walk you
+through how to do these things for UVR.
+All tasks are first assigned in OpenProject so the lead can track
+your process at meetings. Once you have a task assigned to you go to
+the github and assign yourself to the same issue. After that you can
+start committing to do that you will create a branch and can start
+developing. Once you have finished that issue you will create a pull
+request and fill out the devNote in the open project
+
+# Github 
+Main things to look for are repository's, issues, and project boards. 1 branch per issue.
+
+## Naming Standards
+
+**Issues**
+Similar
+standards to CAD naming. However rocket and non-rocket project have
+one key difference. The dash is missing between the subsystem and 
+Project Name.
+
+_Rocket Issue:_
+
+_Non-rocket Issue:_
+
+
