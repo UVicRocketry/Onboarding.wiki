@@ -80,7 +80,7 @@ Sprint Boards are to be maintained by project leads and subsystem leads.
 
 The boards are broken down into 5 column which are shown in the
 screenshot below
-
+![UVR Github Project Board](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/TheBoard.png)
 ### Moving Issues 
 * Todo → In Progress:
 	If assigned member has created a
