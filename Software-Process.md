@@ -137,7 +137,7 @@ in order to push your changes later.
 2. `> git pull`
 3. `> git checkout -b <branchname>`
 
-**Committing **
+****Committing ****
 
 5. `> git status` (tells you whatfiles have been edited)
 6. `> git add <filename>` (doall files with a .)
@@ -155,7 +155,8 @@ in order to push your changes later.
 12. Click the green “compare and pull request”
 
 ******Updating your branch******
-13. > `git checkout main` 
+
+13. > `git checkout main`
 14. `> git pull`
 15. `> git checkout <your branch name>`
 16. `> git pull origin main –-rebase`
