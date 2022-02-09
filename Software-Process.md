@@ -49,7 +49,7 @@ Main things to look for are repository's, issues, and project boards. 1 branch p
 
 ## Naming Standards
 
-**Issues**
+### **Issues**
 Similar
 standards to CAD naming. However rocket and non-rocket project have
 one key difference. The dash is missing between the subsystem and 
@@ -60,7 +60,7 @@ _Rocket Issue:_
 _Non-rocket Issue:_
 ![Non-rocket naming](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/Softwareissuediagramnon-rocket.png)
 
-**Branches**
+### **Branches**
 Branches are to be named almost exactly the same as issues expect they exclude the description at the end.
 
 Example: 
@@ -72,5 +72,5 @@ Issue name: **X1-AV-1** Main loop error checking
 
 Branch name: **X1-AV-1**
 
-**Pull Requests**
+### **Pull Requests**
 Pull requests are named exactly the same and the issue it originated from
