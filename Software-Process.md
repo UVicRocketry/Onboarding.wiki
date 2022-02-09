@@ -15,3 +15,4 @@ For this first meeting of the sprint there is about 30 minutes for discussion fo
 
 During the Sprint each issue will go through the same process shown in the diagram below
 
+![Issue Cycle](https://github.com/UVicRocketry/Onboarding/blob/main/pictures/softwareProcess/issuecycle.png)
