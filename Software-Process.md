@@ -137,17 +137,11 @@ in order to push your changes later.
 2. `> git pull`
 3. `> git checkout -b <branchname>`
 
-
-
-
 **Committing **
 
-5. `> git status` (tells you what
-files have been edited)
-6. `> git add <filename>` (do
-all files with a .)
-7. `> git commit -m` ‘write your commit
-message’
+5. `> git status` (tells you whatfiles have been edited)
+6. `> git add <filename>` (doall files with a .)
+7. `> git commit -m` ‘write your commitmessage’
 8. `> :qw` to get out of vim mode
 
 
@@ -155,11 +149,9 @@ message’
 
 **Creating a pull request**
 
-9.  `> git push  -u origin <branch
-name> (publish branch)`
+9.  `> git push  -u origin <branchname> (publish branch)`
 10. Go to github login to your profile
 11. Go to the repository your commiting to 
-
 12. Click the green “compare and pull request”
 
 **Updating your branch **
