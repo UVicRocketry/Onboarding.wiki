@@ -92,7 +92,7 @@ screenshot below:
 
 ## Contribution
 
-You can either read through this section or watch this video: [https://www.youtube.com/watch?v=2ITdHWdOt40] (Github Tutorial)
+You can either read through this section or watch this video: [Github Tutorial](https://www.youtube.com/watch?v=2ITdHWdOt40l)
 
 Before starting to
 contribute, make sure you have a location to store all of your repositories
