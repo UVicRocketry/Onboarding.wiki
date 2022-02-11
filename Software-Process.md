@@ -11,7 +11,7 @@ the stand-up, leads will show the sprint board
 and discuss the open issues and overall progress. After discussion
 ends, the software portion of the meeting is over. 
 
-For the first meeting of the sprint, there is about 30 minutes of discussion for new issue creation. Whenever a member takes on a a new task or issue, they will set a concrete goal to be accomplished by the end of the sprint. If they think they can't complete the task with the 4 week window, the issue should be broken down more. For the last meeting, there is a retrospective. The retrospective includes member debriefs on the sprint and talking about issues that need to spill over into the next sprint. 
+For the first meeting of the sprint, there is about 30 minutes of discussion for new issue creation. Whenever a member takes on a a new task or issue, they will set a concrete goal to be accomplished by the end of the sprint and bring up any blockers. If they think they can't complete the task with the 4 week window, the issue should be broken down more. For the last meeting, there is a retrospective. The retrospective includes member debriefs on the sprint and talking about issues that need to spill over into the next sprint. 
 
 During the sprint, each issue will go through the same process, as shown in the diagram below:
 
