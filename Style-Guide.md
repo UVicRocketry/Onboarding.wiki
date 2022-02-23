@@ -1,7 +1,7 @@
 Languages that we use:
 
 in order from most to least used
-Python, C++, JavaScript,   C, SQL, matlab(yuck).
+Python, JavaScript,  C++, C, SQL, matlab(yuck).
 
 ## Python 
 
@@ -11,6 +11,13 @@ snake case: `a_variable`
 Classes 
 
 
-Commentting 
+**Commenting**
+Generally your variable names should be named verbosely enough and your logic should be easy enough to follow that you should never have to a comment. 
 
-for 
+However comments in the class definition are very useful.
+
+## JavaScript
+
+## C++
+
+## C
