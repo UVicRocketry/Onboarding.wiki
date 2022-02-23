@@ -19,6 +19,10 @@ Generally your variable names should be named verbosely enough and your logic sh
 However comments in the class definition are very useful.
 
 ## JavaScript
+Always use ES6 standards. 
+
+https://google.github.io/styleguide/jsguide.html
+-> TODO: look at best practices and choose
 
 ## C++
 
