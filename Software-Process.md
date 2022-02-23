@@ -139,12 +139,12 @@ in order to push your changes later.
 5. `> git status` (Tells you which files have been edited)
 6. `> git add <filename>` (You can add all files with a . instead of a filename)
 7. `> git commit -m` ‘write your commit message’
-8. `> :qw` to get out of vim mode
+8. `> :wq` to get out of vim mode
 
 
 **Creating a pull request**
 
-9.  `> git push  -u origin <branchname> (Publish branch)`
+9.  `> git push  -u origin <branchname>` (Publish branch)
 10. Go to Github and login to your profile
 11. Go to the repository you're committing to 
 12. Click the green “Compare and pull request” button
