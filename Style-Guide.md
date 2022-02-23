@@ -6,7 +6,9 @@ Python, JavaScript,  C++, C, SQL, matlab(yuck).
 ## Python 
 
 Variable naming 
-snake case: `a_variable`
+* snake case: `a_variable`
+* Be descriptive with your variable names, always write the full name no aberrations 
+* ex: `ign_s_btn` -> `ignitor_start_button`
 
 Classes 
 
