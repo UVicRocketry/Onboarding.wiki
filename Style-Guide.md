@@ -3,6 +3,8 @@ Languages that we use:
 in order from most to least used
 Python, JavaScript,  C++, C, SQL, matlab(yuck).
 
+All credits to https://google.github.io/styleguide/ for 90% of our guidelines
+
 ## Python 
 
 **Variable naming** 
