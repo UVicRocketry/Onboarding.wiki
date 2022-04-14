@@ -29,3 +29,5 @@ https://google.github.io/styleguide/jsguide.html
 ## C++
 
 ## C
+
+## KiCAD
